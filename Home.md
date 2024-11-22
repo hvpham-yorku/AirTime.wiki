@@ -2,7 +2,7 @@
 
 ## Overview
 
-
+AirTime is an intuitive flight booking system that was created to make life easier on both the admin and customer sides. It allows customers to easily search for flights that fit their preferences, view details such as destinations, times of departure, and prices, and subsequently book them with ease. The admins manage the backend by adding and removing flight information in the system to update it. Accordingly, the system will include vigorous user authentication, which caters to personalized dashboards for Admins and Customers. While customers can see their bookings and manage their traveling plans accordingly, admins will be able to review the flight schedules and availability. Built with usability in mind, AirTime boasts an intuitive, straightforward design and payment processing for booking. This combination of functionality and accessibility removes most of the hassles which makes AirTime perfectly suitable for users.
 
 ## Team 12 Group Members
 
@@ -10,6 +10,8 @@
 - Ossama Benaini (Obenaini) 
 - Dilpreet Bansi (DilpreetBansi)
 
+
+## Code Breakdown
 
 The AirTime application uses the Model-View-Controller design pattern to separate an application into three interconnected parts. This pattern provides a loose coupling between the business logic, representation of data, and user interface, facilitating code maintainability, scalability, and testability. The MVC architecture also supports collaborative development by enabling developers to work independently on each layer.
 
