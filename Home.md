@@ -1,5 +1,16 @@
 **Welcome to the AirTime wiki!**
 
+## Overview
+
+
+
+## Team 12 Group Members
+
+- Hena Patel (henap741)
+- Ossama Benaini (Obenaini) 
+- Dilpreet Bansi (DilpreetBansi)
+
+
 The AirTime application uses the Model-View-Controller design pattern to separate an application into three interconnected parts. This pattern provides a loose coupling between the business logic, representation of data, and user interface, facilitating code maintainability, scalability, and testability. The MVC architecture also supports collaborative development by enabling developers to work independently on each layer.
 
 The following is a high-level overview of the structure and functionality that comprise the AirTime application. This explains various components, the roles these components play, and how they interact in order to attain the system's objective.
