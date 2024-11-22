@@ -3,4 +3,3 @@ Architecture Sketch that is a conceptual and logical representation of the AirTi
 Created by: Hena
 
 ![EECS331_AD](https://github.com/user-attachments/assets/1b803ece-7e6a-452e-9f69-6d2468f2ea55)
-![AirTime_MVC_Architecture_Final](https://github.com/user-attachments/assets/ce6c628b-beb3-4c84-be79-c02b5cf12691)
