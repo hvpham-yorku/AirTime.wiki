@@ -12,7 +12,7 @@ AirTime is an intuitive flight booking system that was created to make life easi
 
 ## Architecture
 
-- [Architecture Design]()
+- [Architecture Design](https://github.com/hvpham-yorku/AirTime/wiki/Architecture-Design)
 
 ## Code Breakdown
 
